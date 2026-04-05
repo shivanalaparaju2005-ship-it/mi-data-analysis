@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mumbai Indians Analytics Dashboard 2022–2025 | IPL Intelligence Hub</title>
+  <meta name="description" content="Complete analytical dashboard for Mumbai Indians IPL team 2022-2025 covering player stats, team analysis, batting, bowling, ground and pitch analysis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- SIDEBAR NAV -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-brand">
+    <div class="brand-logo">🏏</div>
+    <div class="brand-text">
+      <div class="brand-name">MI Analytics</div>
+      <div class="brand-sub">2022 – 2025</div>
+    </div>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-section-label">Overview</div>
+    <a href="#overview" class="nav-item active" data-section="overview">
+      <span class="nav-icon">📊</span> Dashboard
+    </a>
+    <div class="nav-section-label">Team</div>
+    <a href="#team" class="nav-item" data-section="team">
+      <span class="nav-icon">🏆</span> Team Analysis
+    </a>
+    <a href="#players" class="nav-item" data-section="players">
+      <span class="nav-icon">👤</span> Player Profiles
+    </a>
+    <div class="nav-section-label">Performance</div>
+    <a href="#batting" class="nav-item" data-section="batting">
+      <span class="nav-icon">🏏</span> Batting Analysis
+    </a>
+    <a href="#bowling" class="nav-item" data-section="bowling">
+      <span class="nav-icon">🎯</span> Bowling Analysis
+    </a>
+    <div class="nav-section-label">Venue & Conditions</div>
+    <a href="#ground" class="nav-item" data-section="ground">
+      <span class="nav-icon">🏟️</span> Ground Analysis
+    </a>
+    <a href="#weather" class="nav-item" data-section="weather">
+      <span class="nav-icon">🌤️</span> Weather & Pitch
+    </a>
+  </nav>
+  <div class="sidebar-footer">
+    <div class="data-badge">Data: IPL20 · ESPN · Cricbuzz</div>
+  </div>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main-content" id="mainContent">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <h1 class="topbar-title">Mumbai Indians <span class="accent">Intelligence Hub</span></h1>
+    </div>
+    <div class="topbar-right">
+      <div class="season-selector">
+        <label>Season:</label>
+        <div class="season-tabs">
+          <button class="season-tab active" data-year="all">All</button>
+          <button class="season-tab" data-year="2022">2022</button>
+          <button class="season-tab" data-year="2023">2023</button>
+          <button class="season-tab" data-year="2024">2024</button>
+          <button class="season-tab" data-year="2025">2025</button>
+        </div>
+      </div>
+      <div class="live-badge">🔴 LIVE DATA</div>
+    </div>
+  </header>
+
+  <!-- OVERVIEW SECTION -->
+  <section id="overview" class="section active">
+    <div class="section-header">
+      <h2>📊 Dashboard Overview</h2>
+      <p>Mumbai Indians IPL Performance Summary 2022–2025</p>
+    </div>
+
+    <!-- Hero KPI Cards -->
+    <div class="kpi-grid">
+      <div class="kpi-card kpi-primary">
+        <div class="kpi-icon">🏆</div>
+        <div class="kpi-content">
+          <div class="kpi-value">2</div>
+          <div class="kpi-label">Playoff Appearances</div>
+          <div class="kpi-sub">2023, 2025</div>
+        </div>
+        <div class="kpi-trend up">↑ Consistent</div>
+      </div>
+      <div class="kpi-card kpi-gold">
+        <div class="kpi-icon">🏏</div>
+        <div class="kpi-content">
+          <div class="kpi-value">2,157</div>
+          <div class="kpi-label">Total Runs (2025)</div>
+          <div class="kpi-sub">Highest team total</div>
+        </div>
+        <div class="kpi-trend up">↑ Best Season</div>
+      </div>
+      <div class="kpi-card kpi-blue">
+        <div class="kpi-icon">🎯</div>
+        <div class="kpi-content">
+          <div class="kpi-value">75</div>
+          <div class="kpi-label">Team Wickets (2025)</div>
+          <div class="kpi-sub">Most in IPL 2025</div>
+        </div>
+        <div class="kpi-trend up">↑ Best Bowling Unit</div>
+      </div>
+      <div class="kpi-card kpi-purple">
+        <div class="kpi-icon">⭐</div>
+        <div class="kpi-content">
+          <div class="kpi-value">717</div>
+          <div class="kpi-label">SKY Runs (2025)</div>
+          <div class="kpi-sub">Suryakumar Yadav</div>
+        </div>
+        <div class="kpi-trend up">↑ Season Best</div>
+      </div>
+      <div class="kpi-card kpi-orange">
+        <div class="kpi-icon">🚀</div>
+        <div class="kpi-content">
+          <div class="kpi-value">22</div>
+          <div class="kpi-label">Boult Wickets (2025)</div>
+          <div class="kpi-sub">Top Wicket-Taker</div>
+        </div>
+        <div class="kpi-trend up">↑ Tournament High</div>
+      </div>
+      <div class="kpi-card kpi-green">
+        <div class="kpi-icon">📈</div>
+        <div class="kpi-content">
+          <div class="kpi-value">57</div>
+          <div class="kpi-label">Total Wins (2022–25)</div>
+          <div class="kpi-sub">Across all seasons</div>
+        </div>
+        <div class="kpi-trend neutral">— 4 Seasons</div>
+      </div>
+    </div>
+
+    <!-- Season Performance Timeline -->
+    <div class="chart-row">
+      <div class="chart-card wide">
+        <div class="chart-card-header">
+          <h3>📅 Season-by-Season Performance Journey</h3>
+          <div class="chart-legend">
+            <span class="leg wins">Wins</span>
+            <span class="leg losses">Losses</span>
+          </div>
+        </div>
+        <canvas id="seasonPerfChart" height="120"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🏅 Toss Impact</h3>
+        </div>
+        <canvas id="tossChart" height="180"></canvas>
+        <div class="chart-insight">
+          <span class="insight-dot green"></span> Won toss & match: 62%
+        </div>
+      </div>
+    </div>
+
+    <!-- Season Cards Row -->
+    <div class="season-cards-grid">
+      <div class="season-card season-2022 bad">
+        <div class="sc-year">IPL 2022</div>
+        <div class="sc-pos">10th Place ❌</div>
+        <div class="sc-stats">
+          <div class="sc-stat"><div class="sc-val">4</div><div class="sc-key">Wins</div></div>
+          <div class="sc-stat"><div class="sc-val">10</div><div class="sc-key">Losses</div></div>
+          <div class="sc-stat"><div class="sc-val">418</div><div class="sc-key">Top Runs (IK)</div></div>
+          <div class="sc-stat"><div class="sc-val">15</div><div class="sc-key">Top Wkts (JB)</div></div>
+        </div>
+        <div class="sc-summary">Worst season in franchise history. Lost first 8 consecutive matches. Post mega-auction rebuilding phase.</div>
+      </div>
+      <div class="season-card season-2023 good">
+        <div class="sc-year">IPL 2023</div>
+        <div class="sc-pos">4th Place → Qualifier 2 ✅</div>
+        <div class="sc-stats">
+          <div class="sc-stat"><div class="sc-val">9</div><div class="sc-key">Wins</div></div>
+          <div class="sc-stat"><div class="sc-val">5</div><div class="sc-key">Losses</div></div>
+          <div class="sc-stat"><div class="sc-val">605</div><div class="sc-key">Top Runs (SKY)</div></div>
+          <div class="sc-stat"><div class="sc-val">22</div><div class="sc-key">Top Wkts (PC)</div></div>
+        </div>
+        <div class="sc-summary">Remarkable comeback. Bumrah absent. Akash Madhwal's 5/5 in Eliminator vs LSG. Young players stepped up.</div>
+      </div>
+      <div class="season-card season-2024 bad">
+        <div class="sc-year">IPL 2024</div>
+        <div class="sc-pos">10th Place ❌</div>
+        <div class="sc-stats">
+          <div class="sc-stat"><div class="sc-val">4</div><div class="sc-key">Wins</div></div>
+          <div class="sc-stat"><div class="sc-val">10</div><div class="sc-key">Losses</div></div>
+          <div class="sc-stat"><div class="sc-val">417</div><div class="sc-key">Top Runs (RS)</div></div>
+          <div class="sc-stat"><div class="sc-val">20</div><div class="sc-key">Top Wkts (JB)</div></div>
+        </div>
+        <div class="sc-summary">Captaincy change controversy. Hardik Pandya era struggles. Team morale issues. Bumrah outstanding individually.</div>
+      </div>
+      <div class="season-card season-2025 good">
+        <div class="sc-year">IPL 2025</div>
+        <div class="sc-pos">4th Place → Qualifier 2 ✅</div>
+        <div class="sc-stats">
+          <div class="sc-stat"><div class="sc-val">9</div><div class="sc-key">Wins</div></div>
+          <div class="sc-stat"><div class="sc-val">5</div><div class="sc-key">Losses</div></div>
+          <div class="sc-stat"><div class="sc-val">717</div><div class="sc-key">Top Runs (SKY)</div></div>
+          <div class="sc-stat"><div class="sc-val">22</div><div class="sc-key">Top Wkts (TB)</div></div>
+        </div>
+        <div class="sc-summary">Full resurgence. Best bowling unit in tournament. Boult reunited with Bumrah. SKY at peak. Defeated GT in Eliminator.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM ANALYSIS SECTION -->
+  <section id="team" class="section">
+    <div class="section-header">
+      <h2>🏆 Team Analysis</h2>
+      <p>Deep-dive into MI's strategic patterns, win rates, and performance metrics</p>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card kpi-primary">
+        <div class="kpi-icon">🎲</div>
+        <div class="kpi-content">
+          <div class="kpi-value">57%</div>
+          <div class="kpi-label">Toss Win Rate</div>
+          <div class="kpi-sub">4-year average</div>
+        </div>
+      </div>
+      <div class="kpi-card kpi-blue">
+        <div class="kpi-icon">🏃</div>
+        <div class="kpi-content">
+          <div class="kpi-value">68%</div>
+          <div class="kpi-label">Chase Win %</div>
+          <div class="kpi-sub">When batting 2nd</div>
+        </div>
+      </div>
+      <div class="kpi-card kpi-gold">
+        <div class="kpi-icon">🎯</div>
+        <div class="kpi-content">
+          <div class="kpi-value">171.4</div>
+          <div class="kpi-label">Avg 1st Innings</div>
+          <div class="kpi-sub">Runs scored</div>
+        </div>
+      </div>
+      <div class="kpi-card kpi-green">
+        <div class="kpi-icon">🛡️</div>
+        <div class="kpi-content">
+          <div class="kpi-value">163.2</div>
+          <div class="kpi-label">Avg Defended</div>
+          <div class="kpi-sub">In winning games</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🎮 Win/Loss Breakdown by Season</h3>
+        </div>
+        <canvas id="winLossChart" height="200"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🏃 Batting First vs Chase Results</h3>
+        </div>
+        <canvas id="chaseVsDefendChart" height="200"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>📊 Run Rate Progression</h3>
+        </div>
+        <canvas id="rrChart" height="200"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card wide">
+        <div class="chart-card-header">
+          <h3>🔥 Boundary Analysis (4s & 6s) by Season</h3>
+        </div>
+        <canvas id="boundaryChart" height="100"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>⚡ Powerplay Performance</h3>
+        </div>
+        <canvas id="powerplayChart" height="200"></canvas>
+      </div>
+    </div>
+
+    <!-- Head to Head vs All Teams -->
+    <div class="full-table-card">
+      <div class="chart-card-header">
+        <h3>⚔️ Head-to-Head Record vs All IPL Teams (2022–2025)</h3>
+      </div>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Opponent</th>
+              <th>Played</th>
+              <th>Won</th>
+              <th>Lost</th>
+              <th>Win %</th>
+              <th>NR/Tied</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="h2hTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAYER PROFILES SECTION -->
+  <section id="players" class="section">
+    <div class="section-header">
+      <h2>👤 Player Profiles</h2>
+      <p>In-depth analysis of every key Mumbai Indians player across all four seasons</p>
+    </div>
+
+    <div class="player-filter-bar">
+      <button class="filter-btn active" data-filter="all">All Players</button>
+      <button class="filter-btn" data-filter="batters">Batters</button>
+      <button class="filter-btn" data-filter="bowlers">Bowlers</button>
+      <button class="filter-btn" data-filter="allrounders">All-Rounders</button>
+      <button class="filter-btn" data-filter="wk">Wicket-Keepers</button>
+    </div>
+
+    <div class="players-grid" id="playersGrid">
+      <!-- Populated by JS -->
+    </div>
+
+    <!-- Detailed Player Comparison -->
+    <div class="full-table-card" style="margin-top:2rem">
+      <div class="chart-card-header">
+        <h3>📊 Complete Player Stats Table (All Seasons)</h3>
+      </div>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>Role</th>
+              <th>Season</th>
+              <th>Mat</th>
+              <th>Runs</th>
+              <th>Avg</th>
+              <th>SR</th>
+              <th>50s</th>
+              <th>Wkts</th>
+              <th>Eco</th>
+              <th>BBM</th>
+            </tr>
+          </thead>
+          <tbody id="playerStatsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- BATTING ANALYSIS SECTION -->
+  <section id="batting" class="section">
+    <div class="section-header">
+      <h2>🏏 Batting Analysis</h2>
+      <p>Comprehensive batting breakdown — runs, averages, strike rates, phase-wise performance</p>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card kpi-primary">
+        <div class="kpi-icon">💯</div>
+        <div class="kpi-content">
+          <div class="kpi-value">3</div>
+          <div class="kpi-label">Centuries (2022–25)</div>
+          <div class="kpi-sub">Team total hundreds</div>
+        </div>
+      </div>
+      <div class="kpi-card kpi-gold">
+        <div class="kpi-icon">⚡</div>
+        <div class="kpi-content">
+          <div class="kpi-value">148.3</div>
+          <div class="kpi-label">Team Strike Rate</div>
+          <div class="kpi-sub">2022–25 average</div>
+        </div>
+      </div>
+      <div class="kpi-card kpi-blue">
+        <div class="kpi-icon">🎯</div>
+        <div class="kpi-content">
+          <div class="kpi-value">32.4</div>
+          <div class="kpi-label">Team Batting Avg</div>
+          <div class="kpi-sub">All seasons combined</div>
+        </div>
+      </div>
+      <div class="kpi-card kpi-purple">
+        <div class="kpi-icon">💥</div>
+        <div class="kpi-content">
+          <div class="kpi-value">212</div>
+          <div class="kpi-label">Highest Team Score</div>
+          <div class="kpi-sub">2025 season</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🏏 Top Run-Scorers by Season</h3>
+        </div>
+        <canvas id="topBattersChart" height="200"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>⚡ Strike Rate Comparison</h3>
+        </div>
+        <canvas id="strikerateChart" height="200"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card wide">
+        <div class="chart-card-header">
+          <h3>📊 Batting Phase Analysis (PP / Middle / Death)</h3>
+        </div>
+        <canvas id="phaseChart" height="100"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🎯 Runs vs Balls Efficiency</h3>
+        </div>
+        <canvas id="runsVsBallsChart" height="200"></canvas>
+      </div>
+    </div>
+
+    <div class="full-table-card">
+      <div class="chart-card-header">
+        <h3>🏆 Batting Records – All Players All Seasons</h3>
+        <div class="table-search">
+          <input type="text" id="battingSearch" placeholder="Search player..." class="search-input" />
+        </div>
+      </div>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>2022 Runs</th>
+              <th>2023 Runs</th>
+              <th>2024 Runs</th>
+              <th>2025 Runs</th>
+              <th>Total</th>
+              <th>Best Avg</th>
+              <th>Best SR</th>
+              <th>50s</th>
+              <th>100s</th>
+              <th>6s</th>
+            </tr>
+          </thead>
+          <tbody id="battingTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOWLING ANALYSIS SECTION -->
+  <section id="bowling" class="section">
+    <div class="section-header">
+      <h2>🎯 Bowling Analysis</h2>
+      <p>Detailed bowling statistics — wickets, economy, dot balls, and death-over mastery</p>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card kpi-primary">
+        <div class="kpi-icon">🎯</div>
+        <div class="kpi-content">
+          <div class="kpi-value">75</div>
+          <div class="kpi-label">Wickets (2025)</div>
+          <div class="kpi-sub">Best in IPL 2025</div>
+        </div>
+      </div>
+      <div class="kpi-card kpi-gold">
+        <div class="kpi-icon">💨</div>
+        <div class="kpi-content">
+          <div class="kpi-value">8.12</div>
+          <div class="kpi-label">Team Economy</div>
+          <div class="kpi-sub">2025 season avg</div>
+        </div>
+      </div>
+      <div class="kpi-card kpi-blue">
+        <div class="kpi-icon">⚫</div>
+        <div class="kpi-content">
+          <div class="kpi-value">42%</div>
+          <div class="kpi-label">Dot Ball %</div>
+          <div class="kpi-sub">2025 team average</div>
+        </div>
+      </div>
+      <div class="kpi-card kpi-purple">
+        <div class="kpi-icon">🏆</div>
+        <div class="kpi-content">
+          <div class="kpi-value">5/5</div>
+          <div class="kpi-label">Best Bowling (Madhwal)</div>
+          <div class="kpi-sub">Eliminator 2023 vs LSG</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🎯 Top Wicket-Takers by Season</h3>
+        </div>
+        <canvas id="topBowlersChart" height="200"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>💨 Economy Rate Comparison</h3>
+        </div>
+        <canvas id="economyChart" height="200"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>⚫ Dot Ball Analysis</h3>
+        </div>
+        <canvas id="dotBallChart" height="200"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card wide">
+        <div class="chart-card-header">
+          <h3>📊 Bowling Phase Breakdown (PP/Middle/Death Overs)</h3>
+        </div>
+        <canvas id="bowlingPhaseChart" height="100"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🔥 Bumrah vs Boult Career Comparison</h3>
+        </div>
+        <canvas id="bumrahBoultChart" height="200"></canvas>
+      </div>
+    </div>
+
+    <div class="full-table-card">
+      <div class="chart-card-header">
+        <h3>🎯 Complete Bowling Records 2022–2025</h3>
+      </div>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Bowler</th>
+              <th>2022 Wkts</th>
+              <th>2023 Wkts</th>
+              <th>2024 Wkts</th>
+              <th>2025 Wkts</th>
+              <th>Total</th>
+              <th>Best Eco</th>
+              <th>Best Avg</th>
+              <th>Best Fig</th>
+              <th>4W+</th>
+            </tr>
+          </thead>
+          <tbody id="bowlingTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- GROUND ANALYSIS SECTION -->
+  <section id="ground" class="section">
+    <div class="section-header">
+      <h2>🏟️ Ground Analysis</h2>
+      <p>Mumbai Indians' performance across all IPL venues with detailed venue stats</p>
+    </div>
+
+    <div class="venue-cards-grid">
+      <div class="venue-card home">
+        <div class="venue-badge">🏠 HOME</div>
+        <h3 class="venue-name">Wankhede Stadium</h3>
+        <div class="venue-location">📍 Mumbai, Maharashtra</div>
+        <div class="venue-capacity">Capacity: 33,108</div>
+        <div class="venue-stats-grid">
+          <div class="vs"><div class="vs-val">24</div><div class="vs-key">MI Matches</div></div>
+          <div class="vs"><div class="vs-val">15</div><div class="vs-key">MI Wins</div></div>
+          <div class="vs"><div class="vs-val">62.5%</div><div class="vs-key">Win Rate</div></div>
+          <div class="vs"><div class="vs-val">185</div><div class="vs-key">Avg Score</div></div>
+        </div>
+        <div class="venue-pitch-tag batting">🏏 Batting Paradise</div>
+      </div>
+      <div class="venue-card home">
+        <div class="venue-badge">🏠 HOME</div>
+        <h3 class="venue-name">DY Patil Stadium</h3>
+        <div class="venue-location">📍 Navi Mumbai, Maharashtra</div>
+        <div class="venue-capacity">Capacity: 55,000</div>
+        <div class="venue-stats-grid">
+          <div class="vs"><div class="vs-val">12</div><div class="vs-key">MI Matches</div></div>
+          <div class="vs"><div class="vs-val">7</div><div class="vs-key">MI Wins</div></div>
+          <div class="vs"><div class="vs-val">58.3%</div><div class="vs-key">Win Rate</div></div>
+          <div class="vs"><div class="vs-val">174</div><div class="vs-key">Avg Score</div></div>
+        </div>
+        <div class="venue-pitch-tag balanced">⚖️ Balanced Surface</div>
+      </div>
+      <div class="venue-card away">
+        <div class="venue-badge">✈️ AWAY</div>
+        <h3 class="venue-name">Eden Gardens</h3>
+        <div class="venue-location">📍 Kolkata, West Bengal</div>
+        <div class="venue-capacity">Capacity: 66,000+</div>
+        <div class="venue-stats-grid">
+          <div class="vs"><div class="vs-val">8</div><div class="vs-key">MI Matches</div></div>
+          <div class="vs"><div class="vs-val">4</div><div class="vs-key">MI Wins</div></div>
+          <div class="vs"><div class="vs-val">50%</div><div class="vs-key">Win Rate</div></div>
+          <div class="vs"><div class="vs-val">168</div><div class="vs-key">Avg Score</div></div>
+        </div>
+        <div class="venue-pitch-tag bowling">🎯 Spin-Friendly</div>
+      </div>
+      <div class="venue-card away">
+        <div class="venue-badge">✈️ AWAY</div>
+        <h3 class="venue-name">M. Chinnaswamy</h3>
+        <div class="venue-location">📍 Bengaluru, Karnataka</div>
+        <div class="venue-capacity">Capacity: 35,000</div>
+        <div class="venue-stats-grid">
+          <div class="vs"><div class="vs-val">8</div><div class="vs-key">MI Matches</div></div>
+          <div class="vs"><div class="vs-val">3</div><div class="vs-key">MI Wins</div></div>
+          <div class="vs"><div class="vs-val">37.5%</div><div class="vs-key">Win Rate</div></div>
+          <div class="vs"><div class="vs-val">178</div><div class="vs-key">Avg Score</div></div>
+        </div>
+        <div class="venue-pitch-tag batting">🏏 High-Scoring</div>
+      </div>
+      <div class="venue-card away">
+        <div class="venue-badge">✈️ AWAY</div>
+        <h3 class="venue-name">Narendra Modi Stadium</h3>
+        <div class="venue-location">📍 Ahmedabad, Gujarat</div>
+        <div class="venue-capacity">Capacity: 1,32,000</div>
+        <div class="venue-stats-grid">
+          <div class="vs"><div class="vs-val">7</div><div class="vs-key">MI Matches</div></div>
+          <div class="vs"><div class="vs-val">3</div><div class="vs-key">MI Wins</div></div>
+          <div class="vs"><div class="vs-val">42.8%</div><div class="vs-key">Win Rate</div></div>
+          <div class="vs"><div class="vs-val">170</div><div class="vs-key">Avg Score</div></div>
+        </div>
+        <div class="venue-pitch-tag balanced">⚖️ Neutral Pitch</div>
+      </div>
+      <div class="venue-card away">
+        <div class="venue-badge">✈️ AWAY</div>
+        <h3 class="venue-name">Punjab Cricket Assoc.</h3>
+        <div class="venue-location">📍 Mohali, Punjab</div>
+        <div class="venue-capacity">Capacity: 26,000</div>
+        <div class="venue-stats-grid">
+          <div class="vs"><div class="vs-val">6</div><div class="vs-key">MI Matches</div></div>
+          <div class="vs"><div class="vs-val">3</div><div class="vs-key">MI Wins</div></div>
+          <div class="vs"><div class="vs-val">50%</div><div class="vs-key">Win Rate</div></div>
+          <div class="vs"><div class="vs-val">172</div><div class="vs-key">Avg Score</div></div>
+        </div>
+        <div class="venue-pitch-tag balanced">⚖️ Balanced</div>
+      </div>
+    </div>
+
+    <div class="chart-row" style="margin-top:2rem">
+      <div class="chart-card wide">
+        <div class="chart-card-header">
+          <h3>🏟️ MI Win % by Venue</h3>
+        </div>
+        <canvas id="venueWinChart" height="100"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🏠 Home vs Away Performance</h3>
+        </div>
+        <canvas id="homeAwayChart" height="200"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🏟️ Average Score at Each Venue</h3>
+        </div>
+        <canvas id="venueScoreChart" height="200"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🎲 Toss Decision by Venue (Bowl/Bat First)</h3>
+        </div>
+        <canvas id="tossDecisionChart" height="200"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEATHER & PITCH SECTION -->
+  <section id="weather" class="section">
+    <div class="section-header">
+      <h2>🌤️ Weather & Pitch Analysis</h2>
+      <p>How conditions shape Mumbai Indians strategies — dew factor, temperature, pitch wear</p>
+    </div>
+
+    <!-- Pitch Report Cards -->
+    <div class="pitch-cards-grid">
+      <div class="pitch-card wankhede-pitch">
+        <div class="pitch-header">
+          <h3>🏟️ Wankhede Pitch Profile</h3>
+          <div class="pitch-rating batting">Batting: ★★★★★</div>
+        </div>
+        <div class="pitch-details">
+          <div class="pitch-detail">
+            <span class="pd-icon">🟤</span>
+            <div>
+              <div class="pd-title">Soil Type</div>
+              <div class="pd-val">Red Laterite Clay</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">⚡</span>
+            <div>
+              <div class="pd-title">Bounce</div>
+              <div class="pd-val">True & Consistent</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">🌀</span>
+            <div>
+              <div class="pd-title">Spin</div>
+              <div class="pd-val">Minimal (2nd innings)</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">🌊</span>
+            <div>
+              <div class="pd-title">DEW Factor</div>
+              <div class="pd-val">Very High (Night Games)</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">💨</span>
+            <div>
+              <div class="pd-title">Swing</div>
+              <div class="pd-val">Early overs only</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">🎯</span>
+            <div>
+              <div class="pd-title">Avg 1st Innings</div>
+              <div class="pd-val">182–195 runs</div>
+            </div>
+          </div>
+        </div>
+        <div class="pitch-verdict">
+          <strong>Toss Strategy:</strong> Win toss → Bowl first to take advantage of dew in 2nd innings
+        </div>
+      </div>
+
+      <div class="pitch-card dy-pitch">
+        <div class="pitch-header">
+          <h3>🏟️ DY Patil Pitch Profile</h3>
+          <div class="pitch-rating balanced">Balanced: ★★★★☆</div>
+        </div>
+        <div class="pitch-details">
+          <div class="pitch-detail">
+            <span class="pd-icon">🟤</span>
+            <div>
+              <div class="pd-title">Soil Type</div>
+              <div class="pd-val">High-Quality Clay</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">⚡</span>
+            <div>
+              <div class="pd-title">Bounce</div>
+              <div class="pd-val">Even & Predictable</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">🌀</span>
+            <div>
+              <div class="pd-title">Spin</div>
+              <div class="pd-val">Moderate</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">🌊</span>
+            <div>
+              <div class="pd-title">DEW Factor</div>
+              <div class="pd-val">High (Evening matches)</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">💨</span>
+            <div>
+              <div class="pd-title">Swing</div>
+              <div class="pd-val">Powerplay movement</div>
+            </div>
+          </div>
+          <div class="pitch-detail">
+            <span class="pd-icon">🎯</span>
+            <div>
+              <div class="pd-title">Avg 1st Innings</div>
+              <div class="pd-val">168–178 runs</div>
+            </div>
+          </div>
+        </div>
+        <div class="pitch-verdict">
+          <strong>Toss Strategy:</strong> Tends to favor chase – ideal for MI's strong batting lineup
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-row" style="margin-top:2rem">
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🌡️ Temperature & Humidity Impact on Scores</h3>
+        </div>
+        <canvas id="weatherScoreChart" height="200"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>💧 Dew Factor: 1st vs 2nd Innings</h3>
+        </div>
+        <canvas id="dewChart" height="200"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-header">
+          <h3>🌅 Day vs Night Match Results</h3>
+        </div>
+        <canvas id="dayNightChart" height="200"></canvas>
+      </div>
+    </div>
+
+    <!-- Pitch Wear Analysis -->
+    <div class="full-table-card" style="margin-top:2rem">
+      <div class="chart-card-header">
+        <h3>📊 Pitch Wear & Performance Over Match Phases</h3>
+      </div>
+      <canvas id="pitchWearChart" height="80"></canvas>
+    </div>
+
+    <!-- Weather Conditions Table -->
+    <div class="full-table-card" style="margin-top:2rem">
+      <div class="chart-card-header">
+        <h3>🌤️ Match Conditions & Results Summary</h3>
+      </div>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Condition</th>
+              <th>Matches</th>
+              <th>MI Wins</th>
+              <th>Win %</th>
+              <th>Avg Score</th>
+              <th>Avg Wickets</th>
+              <th>Toss Decision Preferred</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="condition-tag sunny">☀️ Clear/Sunny</span></td>
+              <td>28</td><td>16</td><td><span class="good-pct">57.1%</span></td>
+              <td>174</td><td>7.2</td><td>Either</td>
+            </tr>
+            <tr>
+              <td><span class="condition-tag humid">💧 Humid/Cloudy</span></td>
+              <td>22</td><td>14</td><td><span class="good-pct">63.6%</span></td>
+              <td>169</td><td>8.1</td><td>Bowl First</td>
+            </tr>
+            <tr>
+              <td><span class="condition-tag dew">🌙 Dew-affected</span></td>
+              <td>30</td><td>20</td><td><span class="good-pct">66.7%</span></td>
+              <td>181</td><td>7.8</td><td>Bowl First</td>
+            </tr>
+            <tr>
+              <td><span class="condition-tag overcast">☁️ Overcast</span></td>
+              <td>8</td><td>4</td><td><span class="neutral-pct">50%</span></td>
+              <td>165</td><td>8.5</td><td>Bowl First</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Player Modal -->
+<div class="modal-overlay" id="playerModal">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

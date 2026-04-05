@@ -1,0 +1,10 @@
+venue,city,state,capacity,mi_matches_2022_2025,mi_wins,mi_losses,mi_win_pct,avg_1st_innings_score,avg_2nd_innings_score,pitch_type,dew_factor,toss_preferred,home_or_away
+Wankhede Stadium,Mumbai,Maharashtra,33108,24,15,9,62.5,185,192,Batting Paradise,Very High,Bowl First,Home
+DY Patil Stadium,Navi Mumbai,Maharashtra,55000,12,7,5,58.3,174,178,Balanced,High,Bowl First,Home
+Eden Gardens,Kolkata,West Bengal,66000,8,4,4,50.0,168,165,Spin-Friendly,Medium,Either,Away
+M. Chinnaswamy Stadium,Bengaluru,Karnataka,35000,8,3,5,37.5,182,185,High-Scoring,Medium,Bat First,Away
+Narendra Modi Stadium,Ahmedabad,Gujarat,132000,7,3,4,42.9,170,168,Balanced,Low,Either,Away
+PCA Stadium,Mohali,Punjab,26000,6,3,3,50.0,172,170,Balanced,Medium,Either,Away
+MA Chidambaram Stadium,Chennai,Tamil Nadu,50000,6,2,4,33.3,158,162,Spin Track,Low,Bat First,Away
+Arun Jaitley Stadium,Delhi,Delhi,41820,6,4,2,66.7,175,171,Batting Paradise,Medium,Bowl First,Away
+Rajiv Gandhi Intl. Stadium,Hyderabad,Telangana,55000,5,3,2,60.0,176,174,Batting Paradise,High,Bowl First,Away

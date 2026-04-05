@@ -1,0 +1,5 @@
+season,toss_wins,toss_losses,chose_bowl_after_toss_win,chose_bat_after_toss_win,mi_wins_when_toss_won,mi_wins_when_toss_lost,won_batting_first,won_chasing,highest_team_score,lowest_team_score,highest_score_vs,lowest_score_vs,best_bowling_effort,best_bowling_effort_vs,biggest_win_runs,biggest_win_wickets,worst_loss_runs,worst_loss_wickets
+2022,7,7,5,2,3,1,1,3,"195/5","82 all out","vs RCB","vs CSK","Bumrah 5/10","vs KKR",45,6,72,8
+2023,9,5,6,3,7,2,3,6,"218/5","141 all out","vs SRH","vs RR","Madhwal 5/5","vs LSG (Elim)",48,5,38,9
+2024,8,6,5,3,3,1,1,3,"247/9","98 all out","vs DC","vs CSK","Bumrah 5/21","vs RCB",62,7,64,8
+2025,9,5,7,2,6,3,3,6,"235/4","120 all out","vs SRH","vs CSK","Boult 4/18","vs GT",55,6,42,9

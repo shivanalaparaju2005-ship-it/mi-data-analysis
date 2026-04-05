@@ -1,0 +1,27 @@
+player,nationality,role,season,matches,innings,runs,not_outs,highest_score,average,strike_rate,fours,sixes,fifties,hundreds,duck,data_source
+Rohit Sharma,India,BAT,2022,14,14,268,0,48,19.14,120.18,27,8,0,0,2,ESPN Cricinfo / mykhel.com
+Ishan Kishan,India,WK-BAT,2022,14,14,418,1,81,32.15,120.11,40,18,3,0,0,ESPN Cricinfo / mykhel.com
+Tilak Varma,India,BAT,2022,14,11,397,0,61,36.09,131.02,38,12,3,0,1,ESPN Cricinfo
+Suryakumar Yadav,India,BAT,2022,14,13,303,1,103*,25.25,152.26,20,22,2,1,2,ESPN Cricinfo
+Dewald Brevis,South Africa,BAT,2022,8,8,161,1,49,23.00,141.23,14,9,1,0,1,ESPN Cricinfo
+Tim David,Singapore,BAT,2022,8,8,189,3,45*,37.80,162.93,9,16,0,0,1,ESPN Cricinfo
+Daniel Sams,Australia,AR,2022,11,9,89,3,39*,14.83,143.55,6,6,0,0,1,ESPN Cricinfo
+Rohit Sharma,India,BAT,2023,14,14,260,3,57,23.64,129.35,26,10,2,0,1,ESPN Cricinfo
+Suryakumar Yadav,India,BAT,2023,16,15,605,2,103,46.54,165.98,44,40,5,1,1,ESPN Cricinfo / iplt20.com
+Ishan Kishan,India,WK-BAT,2023,16,14,390,1,81,29.23,134.02,36,14,2,0,2,ESPN Cricinfo
+Tilak Varma,India,BAT,2023,16,14,343,4,51,34.30,139.84,28,16,2,0,1,ESPN Cricinfo
+Tim David,Singapore,BAT,2023,14,12,330,5,45*,47.14,173.68,11,27,2,0,1,ESPN Cricinfo
+Rohit Sharma,India,BAT,2024,14,14,417,1,105*,32.08,150.00,45,23,1,1,1,ESPN Cricinfo / ndtv.com
+Tilak Varma,India,BAT,2024,13,12,416,2,56,41.60,149.64,35,19,3,0,1,ESPN Cricinfo / ndtv.com
+Suryakumar Yadav,India,BAT,2024,14,14,302,2,52,25.17,161.50,18,22,2,0,1,ESPN Cricinfo
+Tim David,Singapore,BAT,2024,14,11,246,5,72*,41.00,175.00,8,21,1,0,0,ESPN Cricinfo
+Ishan Kishan,India,WK-BAT,2024,7,7,147,0,46,21.00,126.72,14,4,1,0,1,ESPN Cricinfo
+Hardik Pandya,India,AR,2024,12,12,216,3,40,24.00,142.10,17,13,1,0,2,ESPN Cricinfo
+Suryakumar Yadav,India,BAT,2025,16,12,717,1,104*,65.18,167.91,52,47,6,1,0,ESPN Cricinfo / newsbytesapp.com
+Ryan Rickelton,South Africa,WK-BAT,2025,16,16,487,0,68,30.44,139.71,44,22,4,0,2,ESPN Cricinfo
+Rohit Sharma,India,BAT,2025,13,13,417,1,72,34.75,138.54,40,18,3,0,1,ESPN Cricinfo
+Tilak Varma,India,BAT,2025,16,15,346,4,61,31.45,151.97,28,18,1,0,1,ESPN Cricinfo
+Tim David,Singapore,BAT,2025,15,11,263,5,56*,43.83,179.45,7,26,1,0,0,ESPN Cricinfo
+Hardik Pandya,India,AR,2025,14,12,296,4,55*,37.00,157.45,18,24,1,0,1,ESPN Cricinfo
+Naman Dhir,India,BAT,2025,14,12,242,5,46*,34.57,158.17,16,17,2,0,1,ESPN Cricinfo
+Dewald Brevis,South Africa,BAT,2025,5,5,147,0,52,29.40,158.06,10,9,0,0,0,ESPN Cricinfo
